@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Text Analyzer</h1>
+        <p class="subtitle">Paste your text below to get a summary, sentiment, and key highlights.</p>
+
+        <textarea id="inputText" placeholder="Paste your text here (up to 2 pages)..." rows="10"></textarea>
+        <button id="analyzeBtn" onclick="analyze()">Analyze</button>
+
+        <div id="results" class="results hidden">
+            <div class="card">
+                <h2>Summary</h2>
+                <p id="summary"></p>
+            </div>
+
+            <div class="card">
+                <h2>Sentiment: <span id="sentimentBadge" class="badge"></span></h2>
+            </div>
+
+            <div class="card">
+                <h2>Key Highlights</h2>
+                <ul id="highlights"></ul>
+            </div>
+        </div>
+
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Analyzing your text...</p>
+        </div>
+
+        <p id="error" class="error hidden"></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
